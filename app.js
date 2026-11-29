@@ -51,3 +51,14 @@ window.addEventListener("online", function () {
 window.addEventListener("offline", function () {
   console.log("Offline mode");
 });
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(function () {
+        console.log("Offline support activated");
+      })
+      .catch(function (error) {
+        console.error("Service Worker error:", error);
+      });
+  });
+}
