@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b172a">
+  <title>Self Future Online Work</title>
+  <meta name="description" content="Self Future Online Work - Online work platform">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h2>Self Future</h2>
+    <button id="menuBtn" aria-label="Menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Self Future Online Work</h1>
+      <p>নিজের ভবিষ্যৎ গড়ুন অনলাইনে কাজের মাধ্যমে।</p>
+      <div class="buttons">
+        <button onclick="showAuth('register')">নতুন অ্যাকাউন্ট</button>
+        <button class="secondary" onclick="showAuth('login')">লগইন</button>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>আমাদের প্ল্যাটফর্ম</h2>
+      <div class="card">
+        <h3>👤 ব্যবহারকারী অ্যাকাউন্ট</h3>
+        <p>নিজস্ব অ্যাকাউন্ট তৈরি ও পরিচালনা করুন।</p>
+      </div>
+      <div class="card">
+        <h3>💼 অনলাইন কাজ</h3>
+        <p>কাজের তালিকা দেখুন ও কাজের জন্য আবেদন করুন।</p>
+      </div>
+      <div class="card">
+        <h3>💰 আয়ের হিসাব</h3>
+        <p>আপনার কাজ ও আয়ের হিসাব দেখুন।</p>
+      </div>
+      <div class="card">
+        <h3>📱 মোবাইল সাপোর্ট</h3>
+        <p>মোবাইল এবং কম্পিউটার উভয় ডিভাইসে ব্যবহারযোগ্য।</p>
+      </div>
+    </section>
+
+    <section id="auth" class="auth hidden">
+      <h2 id="authTitle">অ্যাকাউন্ট</h2>
+      <form id="authForm">
+        <input type="text" id="name" placeholder="আপনার নাম">
+        <input type="email" id="email" placeholder="ইমেইল ঠিকানা" required>
+        <input type="password" id="password" placeholder="পাসওয়ার্ড" required>
+        <button type="submit">চালিয়ে যান</button>
+      </form>
+      <p id="message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Self Future Online Work</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
